@@ -1,11 +1,12 @@
-from paths import APP_CONFIG_FPATH, PROMPT_CONFIG_FPATH, OUTPUTS_DIR, VECTOR_DB_DIR
+from paths import APP_CONFIG_FPATH, PROMPT_CONFIG_FPATH, OUTPUTS_DIR, VECTOR_DB_DIR,ROOT_DIR,ENV_FPATH
 from chromadb import PersistentClient
 import os
 
 # D ="/workspaces/askME/outputs/vector_db"
 
 if __name__ == "__main__":
-    # print(VECTOR_DB_DIR)
+    print(ROOT_DIR)
+    print(ENV_FPATH)
     # print(D)
     # client = PersistentClient(path=D)
     # for col in client.list_collections():

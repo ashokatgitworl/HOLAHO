@@ -5,11 +5,11 @@ ENV_FPATH = os.path.join(ROOT_DIR, ".env")
 
 CODE_DIR = os.path.join(ROOT_DIR, "code")
 
-APP_CONFIG_FPATH = os.path.join(ROOT_DIR, "ASKM/config", "config.yaml")
-PROMPT_CONFIG_FPATH = os.path.join(ROOT_DIR, "ASKM/config", "prompt_config.yaml")
-OUTPUTS_DIR = os.path.join(ROOT_DIR, "ASKM/outputs")
+APP_CONFIG_FPATH = os.path.join(ROOT_DIR, "HOLAHO/config", "config.yaml")
+PROMPT_CONFIG_FPATH = os.path.join(ROOT_DIR, "HOLAHO/config", "prompt_config.yaml")
+OUTPUTS_DIR = os.path.join(ROOT_DIR, "HOLAHO/outputs")
 
-DATA_DIR = os.path.join(ROOT_DIR, "ASKM/Source")
+DATA_DIR = os.path.join(ROOT_DIR, "HOLAHO/Source")
 PUBLICATION_FPATH = os.path.join(DATA_DIR, "publication.md")
 
 VECTOR_DB_DIR = os.path.join(OUTPUTS_DIR, "vector_db")
