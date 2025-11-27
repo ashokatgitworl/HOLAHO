@@ -7,6 +7,9 @@ import os
 if __name__ == "__main__":
     print(ROOT_DIR)
     print(ENV_FPATH)
+    import chromadb
+    print(chromadb.__version__)
+
     # print(D)
     # client = PersistentClient(path=D)
     # for col in client.list_collections():
